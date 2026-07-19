@@ -1,0 +1,49 @@
+{
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Weather Dashboard",
+      "description": "A React dashboard that shows a 5-day forecast using the OpenWeather API.",
+      "tags": ["react", "api", "css"],
+      "repoUrl": "",
+      "liveUrl": "",
+      "status": "completed",
+      "createdAt": "2026-01-10T00:00:00.000Z"
+    }
+  ],
+  "learningItems": [
+    {
+      "id": "l1",
+      "topic": "JavaScript Promises & async/await",
+      "category": "JavaScript",
+      "status": "in-progress",
+      "progress": 60,
+      "notes": "Comfortable with .then chains, still practicing Promise.all patterns.",
+      "updatedAt": "2026-02-01T00:00:00.000Z"
+    }
+  ],
+  "practiceLog": [
+    {
+      "id": "c1",
+      "challenge": "Two Sum",
+      "difficulty": "easy",
+      "topic": "arrays",
+      "status": "solved",
+      "attempts": 2,
+      "timeSpentMin": 25,
+      "solvedAt": "2026-02-05T00:00:00.000Z"
+    }
+  ],
+  "resume": {
+    "name": "",
+    "title": "",
+    "email": "",
+    "location": "",
+    "summary": "",
+    "skills": [],
+    "experience": [],
+    "education": [],
+    "links": { "github": "", "linkedin": "", "portfolio": "" }
+  },
+  "githubUsername": ""
+}
